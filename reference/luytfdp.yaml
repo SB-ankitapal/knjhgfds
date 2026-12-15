@@ -151,6 +151,20 @@ paths:
       description: Create a new user.
       x-stoplight:
         id: 4h8ctdd2isqts
+  '/ijhugyftgd/oliuythfgdr/{uhygfd}':
+    parameters:
+      - schema:
+          type: string
+        name: uhygfd
+        in: path
+        required: true
+    get:
+      summary: kjhgfc
+      tags: []
+      responses: {}
+      operationId: get-ijhugyftgd-oliuythfgdr-uhygfd
+      x-stoplight:
+        id: o7467blhl2unz
 components:
   schemas:
     User:
