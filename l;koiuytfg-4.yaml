@@ -1,0 +1,291 @@
+openapi: 3.1.0
+x-stoplight:
+  id: 9z5fy8o8u7h35
+info:
+  title: l;koiuytfg
+  version: '1.0'
+  description: ',lbnmouyt'
+servers:
+  - url: 'http://localhost:3000'
+paths:
+  '/users/{userId}':
+    parameters:
+      - schema:
+          type: integer
+        name: userId
+        in: path
+        required: true
+        description: Id of an existing user.
+    get:
+      summary: Get User Info by User ID
+      tags: []
+      responses:
+        '200':
+          description: User Found456789
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  bhvgcfxgh:
+                    type: string
+                    x-stoplight:
+                      id: 23rnhkl256zy0
+                  jhfjgkh:
+                    $ref: ../models/kjhgfd.yaml
+                    x-stoplight:
+                      id: nkvgq33dfu142
+        '404':
+          description: User Not Found
+      operationId: get-users-userId
+      description: Retrieve the information of the user with the matching user ID.
+      x-stoplight:
+        id: oca30p0iuj7da
+    patch:
+      summary: Update User Information
+      operationId: patch-users-userId
+      responses:
+        '200':
+          description: User Updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+              examples:
+                Updated User Rebecca Baker:
+                  value:
+                    id: 13
+                    firstName: Rebecca
+                    lastName: Baker
+                    email: rebecca@gmail.com
+                    dateOfBirth: '1985-10-02'
+                    emailVerified: false
+                    createDate: '2019-08-24'
+        '404':
+          description: User Not Found
+        '409':
+          description: Email Already Taken
+      description: Update the information of an existing user.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                firstName:
+                  type: string
+                lastName:
+                  type: string
+                email:
+                  type: string
+                  description: 'If a new email is given, the user''s email verified property will be set to false.'
+                dateOfBirth:
+                  type: string
+            examples:
+              Update First Name:
+                value:
+                  firstName: Rebecca
+              Update Email:
+                value:
+                  email: rebecca@gmail.com
+              Update Last Name & Date of Birth:
+                value:
+                  lastName: Baker
+                  dateOfBirth: '1985-10-02'
+        description: Patch user properties to update.
+      x-stoplight:
+        id: y5081h4by3v76
+  /user:
+    post:
+      summary: Create New User
+      operationId: post-user
+      responses:
+        '200':
+          description: User Created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+              examples:
+                New User Bob Fellow:
+                  value:
+                    id: 12
+                    firstName: Bob
+                    lastName: Fellow
+                    email: bob.fellow@gmail.com
+                    dateOfBirth: '1996-08-24'
+                    emailVerified: false
+                    createDate: '2020-11-18'
+        '400':
+          description: Missing Required Information
+        '409':
+          description: Email Already Taken
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                firstName:
+                  type: string
+                lastName:
+                  type: string
+                email:
+                  type: string
+                dateOfBirth:
+                  type: string
+                  format: date
+              required:
+                - firstName
+                - lastName
+                - email
+                - dateOfBirth
+            examples:
+              Create User Bob Fellow:
+                value:
+                  firstName: Bob
+                  lastName: Fellow
+                  email: bob.fellow@gmail.com
+                  dateOfBirth: '1996-08-24'
+        description: Post the necessary fields for the API to create a new user.
+      description: Create a new user.
+      x-stoplight:
+        id: l3dzay223bz3k
+  '/gfhj/fcghjkl{dfghjkl}fghjkl{fghjk}/fdghjkl/dfghjk':
+    parameters:
+      - schema:
+          type: number
+        name: dfghjkl
+        in: path
+        required: true
+      - schema:
+          type: string
+        name: fghjk
+        in: path
+        required: true
+      - schema:
+          type: string
+        name: dfghjkl
+        in: path
+        required: true
+      - schema:
+          type: string
+        name: fghjk
+        in: path
+        required: true
+      - schema:
+          type: string
+        name: dfghjkl
+        in: path
+        required: true
+      - schema:
+          type: string
+        name: fghjk
+        in: path
+        required: true
+    get:
+      summary: Your GET endpoint
+      tags: []
+      responses: {}
+      operationId: get-gfhj-fcghjkl-dfghjkl-fghjkl-fghjk-fdghjkl-dfghjk
+      x-stoplight:
+        id: gz5rfwsb2qtvv
+      description: mhgc
+    patch:
+      summary: Your PATCH endpoint
+      tags: []
+      responses: {}
+      operationId: patch-gfhj-fcghjkl-dfghjkl-fghjkl-fghjk-fdghjkl-dfghjk
+      x-stoplight:
+        id: xkv7hv7dgbrc6
+    delete:
+      summary: Your DELETE endpoint
+      tags: []
+      responses: {}
+      operationId: delete-gfhj-fcghjkl-dfghjkl-fghjkl-fghjk-fdghjkl-dfghjk
+      x-stoplight:
+        id: dkqycsi2w1i7t
+  '/gfhjk/hjk/{gfhjk}':
+    parameters:
+      - schema:
+          type: string
+        name: gfhjk
+        in: path
+        required: true
+      - schema:
+          type: string
+        name: gfhjk
+        in: path
+        required: true
+    get:
+      summary: Your GET endpoint
+      tags: []
+      responses: {}
+      operationId: get-gfhjk-hjk-gfhjk
+      x-stoplight:
+        id: 1w6jj7qub37ha
+    post:
+      summary: Your POST endpoint
+      tags: []
+      responses: {}
+      operationId: post-gfhjk-hjk-gfhjk
+      x-stoplight:
+        id: w3qqslqmfa3xt
+components:
+  schemas:
+    User:
+      title: User
+      type: object
+      description: ''
+      examples:
+        - id: 142
+          firstName: Alice
+          lastName: Smith
+          email: alice.smith@gmail.com
+          dateOfBirth: '1997-10-31'
+          emailVerified: true
+          signUpDate: '2019-08-24'
+      properties:
+        id:
+          type: integer
+          description: Unique identifier for the given user.
+          x-stoplight:
+            id: u63i50olucrdi
+        firstName:
+          type: string
+          x-stoplight:
+            id: 13trg0pbu1167
+        lastName:
+          type: string
+          x-stoplight:
+            id: 9qhbtyd49rzso
+        email:
+          type: string
+          format: email
+          x-stoplight:
+            id: 5578jjj34qlgf
+        dateOfBirth:
+          type: string
+          format: date
+          example: '1997-10-31'
+          x-stoplight:
+            id: 1vc0l1bxp3h2l
+        emailVerified:
+          type: boolean
+          description: Set to true if the user's email has been verified.
+          x-stoplight:
+            id: v0drmaypxu6ki
+        createDate:
+          type: string
+          format: date
+          description: The date that the user was created.
+          x-stoplight:
+            id: eze0uw8zfbqq9
+      required:
+        - id
+        - firstName
+        - lastName
+        - email
+        - emailVerified
+      x-stoplight:
+        id: 4zo9yajdunxel
